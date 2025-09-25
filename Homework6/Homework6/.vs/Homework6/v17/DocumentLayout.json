@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Desktop\\Software\\COP1000\\Homework6\\Homework6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3C70D8-8094-47AB-9AD0-F25C7F946EBD}|Homework6\\Homework6.vcxproj|D:\\Desktop\\Software\\COP1000\\Homework6\\Homework6\\Homework6\\Homework6.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FE3C70D8-8094-47AB-9AD0-F25C7F946EBD}|Homework6\\Homework6.vcxproj|solutionrelative:Homework6\\Homework6.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Homework6.c",
+              "DocumentMoniker": "D:\\Desktop\\Software\\COP1000\\Homework6\\Homework6\\Homework6\\Homework6.c",
+              "RelativeDocumentMoniker": "Homework6\\Homework6.c",
+              "ToolTip": "D:\\Desktop\\Software\\COP1000\\Homework6\\Homework6\\Homework6\\Homework6.c",
+              "RelativeToolTip": "Homework6\\Homework6.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-03-07T04:56:58.431Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

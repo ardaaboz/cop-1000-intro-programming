@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Desktop\\Software\\COP1000\\Homework8\\Homework8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE0A0D61-2F69-42A9-BC6A-5D9851EAFF65}|Homework8\\Homework8.vcxproj|D:\\Desktop\\Software\\COP1000\\Homework8\\Homework8\\Homework8\\Homework8.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AE0A0D61-2F69-42A9-BC6A-5D9851EAFF65}|Homework8\\Homework8.vcxproj|solutionrelative:Homework8\\Homework8.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Homework8.c",
+              "DocumentMoniker": "D:\\Desktop\\Software\\COP1000\\Homework8\\Homework8\\Homework8\\Homework8.c",
+              "RelativeDocumentMoniker": "Homework8\\Homework8.c",
+              "ToolTip": "D:\\Desktop\\Software\\COP1000\\Homework8\\Homework8\\Homework8\\Homework8.c",
+              "RelativeToolTip": "Homework8\\Homework8.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-03-30T02:20:27.553Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
